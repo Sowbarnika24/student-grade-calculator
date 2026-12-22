@@ -1,0 +1,26 @@
+TEST CASES - Student Grade Calculator
+
+VALID MARKS
+Input   Expected grade
+100     A
+90      A
+89      B
+85      B
+80      B
+79      C
+70      C
+69      D
+60      D
+59      F
+0       F
+89.5    B   (decimals are accepted)
+
+INVALID MARKS (program should ask again)
+Input   Expected behaviour
+-1      "Marks must be between 0 and 100."
+101     "Marks must be between 0 and 100."
+abc     "Please enter a number, for example 85."
+(blank) "Please enter a number, for example 85."
+
+INVALID NAME
+(blank) "Name cannot be empty." then asks again
